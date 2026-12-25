@@ -1,5 +1,6 @@
 # Исходный датасет
 UNSW_NB15_training-set.csv
+UNSW_NB15_testing-set.csv
 
 # Временные файлы Python
 __pycache__/
@@ -15,3 +16,4 @@ venv/
 # Системные файлы
 .DS_Store
 Thumbs.db
+
